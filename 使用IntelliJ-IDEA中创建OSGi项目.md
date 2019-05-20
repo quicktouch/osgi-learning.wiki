@@ -1,0 +1,1 @@
+# 使用IntelliJ IDEA中创建OSGi项目
